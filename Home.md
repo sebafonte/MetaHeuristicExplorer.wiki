@@ -12,6 +12,6 @@ Main ideas is to have:
 - Model object with languages, representations and algorithms. 
 
 As documentation, we have:
-- Usage example (coming soon xD).
+- Usage examples.
 - Gallery with miscellaneous examples using the tool.
 
